@@ -1,0 +1,24 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# secrets & local artefacts
+*.key
+*.skid
+.env
+*.pem
+id_rsa*
+.token
+
+# os
+.DS_Store
